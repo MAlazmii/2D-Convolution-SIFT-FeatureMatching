@@ -21,6 +21,10 @@ The filtering notebook makes the per-pixel operation explicit. The matching note
 
 Open the notebooks on GitHub to inspect their saved image outputs without executing them. The matching notebook records 14 accepted SIFT matches and 6 accepted ORB matches for its image pair and settings. These counts describe that saved run and are not a general performance comparison.
 
+## How accurate are the retained matches?
+
+[Explore the geometry check](validation/geometry/) on 12 synthetic pairs with known transformations. Of 9,418 ORB matches retained by RANSAC, 9,385 fell within three pixels of the expected position. The filter also discarded 405 geometrically correct matches. These tests use generated textures, with separate results for translation, rotation, perspective and occlusion.
+
 ## Run locally
 
 Install the notebook tools and the libraries imported by the source:
@@ -42,11 +46,11 @@ Open the notebooks with Jupyter and run all cells in order. Both now import thei
 
 ```sh
 python -m pip install -r requirements-dev.txt
-python -m pytest --rootdir=. tests
+python -m pytest --rootdir=. tests validation/geometry
 ```
 
 The tests use generated inputs to check signed convolution, border behavior, aspect ratios, descriptor distance selection, missing input, and featureless images. The original photographs were unavailable, so the historical comparison was not reproduced and no new SIFT-versus-ORB accuracy claim is made.
 
 ## Automated checks
 
-GitHub Actions runs these generated-input tests with Python 3.11 and headless Matplotlib on pushes and pull requests. The workflow does not execute the notebooks or reproduce the historical photograph-matching result because the original JPEG inputs are unavailable.
+GitHub Actions runs these generated-input tests with Python 3.11 and headless Matplotlib on pushes and pull requests. The workflow checks notebook processing with generated inputs and runs the geometry tests. The original JPEGs remain unavailable.
