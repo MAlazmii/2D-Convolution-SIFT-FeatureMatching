@@ -1,0 +1,295 @@
+{
+  "python": "3.11.7",
+  "platform": [
+    "Darwin",
+    "arm64"
+  ],
+  "opencv": "4.11.0",
+  "numpy": "1.26.4",
+  "ratio": 0.8,
+  "error_limit_px": 3.0,
+  "totals": {
+    "SIFT": {
+      "candidates": 61614,
+      "retained": 61044,
+      "correct_retained": 61044,
+      "incorrect_retained": 0,
+      "correct_discarded": 0,
+      "incorrect_discarded": 570
+    },
+    "ORB": {
+      "candidates": 10160,
+      "retained": 9418,
+      "correct_retained": 9385,
+      "incorrect_retained": 33,
+      "correct_discarded": 405,
+      "incorrect_discarded": 337
+    }
+  },
+  "rows": [
+    {
+      "seed": 42,
+      "case": "shift",
+      "method": "SIFT",
+      "candidates": 6620,
+      "retained": 6614,
+      "correct_retained": 6614,
+      "incorrect_retained": 0,
+      "correct_discarded": 0,
+      "incorrect_discarded": 6
+    },
+    {
+      "seed": 42,
+      "case": "shift",
+      "method": "ORB",
+      "candidates": 1132,
+      "retained": 1119,
+      "correct_retained": 1119,
+      "incorrect_retained": 0,
+      "correct_discarded": 0,
+      "incorrect_discarded": 13
+    },
+    {
+      "seed": 42,
+      "case": "turn_and_shrink",
+      "method": "SIFT",
+      "candidates": 4269,
+      "retained": 4211,
+      "correct_retained": 4211,
+      "incorrect_retained": 0,
+      "correct_discarded": 0,
+      "incorrect_discarded": 58
+    },
+    {
+      "seed": 42,
+      "case": "turn_and_shrink",
+      "method": "ORB",
+      "candidates": 704,
+      "retained": 661,
+      "correct_retained": 658,
+      "incorrect_retained": 3,
+      "correct_discarded": 14,
+      "incorrect_discarded": 29
+    },
+    {
+      "seed": 42,
+      "case": "perspective",
+      "method": "SIFT",
+      "candidates": 5166,
+      "retained": 5115,
+      "correct_retained": 5115,
+      "incorrect_retained": 0,
+      "correct_discarded": 0,
+      "incorrect_discarded": 51
+    },
+    {
+      "seed": 42,
+      "case": "perspective",
+      "method": "ORB",
+      "candidates": 884,
+      "retained": 788,
+      "correct_retained": 783,
+      "incorrect_retained": 5,
+      "correct_discarded": 56,
+      "incorrect_discarded": 40
+    },
+    {
+      "seed": 42,
+      "case": "perspective_occluded",
+      "method": "SIFT",
+      "candidates": 4661,
+      "retained": 4574,
+      "correct_retained": 4574,
+      "incorrect_retained": 0,
+      "correct_discarded": 0,
+      "incorrect_discarded": 87
+    },
+    {
+      "seed": 42,
+      "case": "perspective_occluded",
+      "method": "ORB",
+      "candidates": 785,
+      "retained": 700,
+      "correct_retained": 698,
+      "incorrect_retained": 2,
+      "correct_discarded": 43,
+      "incorrect_discarded": 42
+    },
+    {
+      "seed": 43,
+      "case": "shift",
+      "method": "SIFT",
+      "candidates": 6600,
+      "retained": 6597,
+      "correct_retained": 6597,
+      "incorrect_retained": 0,
+      "correct_discarded": 0,
+      "incorrect_discarded": 3
+    },
+    {
+      "seed": 43,
+      "case": "shift",
+      "method": "ORB",
+      "candidates": 1053,
+      "retained": 977,
+      "correct_retained": 976,
+      "incorrect_retained": 1,
+      "correct_discarded": 60,
+      "incorrect_discarded": 16
+    },
+    {
+      "seed": 43,
+      "case": "turn_and_shrink",
+      "method": "SIFT",
+      "candidates": 4235,
+      "retained": 4176,
+      "correct_retained": 4176,
+      "incorrect_retained": 0,
+      "correct_discarded": 0,
+      "incorrect_discarded": 59
+    },
+    {
+      "seed": 43,
+      "case": "turn_and_shrink",
+      "method": "ORB",
+      "candidates": 655,
+      "retained": 592,
+      "correct_retained": 590,
+      "incorrect_retained": 2,
+      "correct_discarded": 36,
+      "incorrect_discarded": 27
+    },
+    {
+      "seed": 43,
+      "case": "perspective",
+      "method": "SIFT",
+      "candidates": 5173,
+      "retained": 5130,
+      "correct_retained": 5130,
+      "incorrect_retained": 0,
+      "correct_discarded": 0,
+      "incorrect_discarded": 43
+    },
+    {
+      "seed": 43,
+      "case": "perspective",
+      "method": "ORB",
+      "candidates": 867,
+      "retained": 823,
+      "correct_retained": 817,
+      "incorrect_retained": 6,
+      "correct_discarded": 17,
+      "incorrect_discarded": 27
+    },
+    {
+      "seed": 43,
+      "case": "perspective_occluded",
+      "method": "SIFT",
+      "candidates": 4623,
+      "retained": 4541,
+      "correct_retained": 4541,
+      "incorrect_retained": 0,
+      "correct_discarded": 0,
+      "incorrect_discarded": 82
+    },
+    {
+      "seed": 43,
+      "case": "perspective_occluded",
+      "method": "ORB",
+      "candidates": 776,
+      "retained": 667,
+      "correct_retained": 662,
+      "incorrect_retained": 5,
+      "correct_discarded": 80,
+      "incorrect_discarded": 29
+    },
+    {
+      "seed": 44,
+      "case": "shift",
+      "method": "SIFT",
+      "candidates": 6500,
+      "retained": 6496,
+      "correct_retained": 6496,
+      "incorrect_retained": 0,
+      "correct_discarded": 0,
+      "incorrect_discarded": 4
+    },
+    {
+      "seed": 44,
+      "case": "shift",
+      "method": "ORB",
+      "candidates": 1122,
+      "retained": 1088,
+      "correct_retained": 1085,
+      "incorrect_retained": 3,
+      "correct_discarded": 7,
+      "incorrect_discarded": 27
+    },
+    {
+      "seed": 44,
+      "case": "turn_and_shrink",
+      "method": "SIFT",
+      "candidates": 4157,
+      "retained": 4102,
+      "correct_retained": 4102,
+      "incorrect_retained": 0,
+      "correct_discarded": 0,
+      "incorrect_discarded": 55
+    },
+    {
+      "seed": 44,
+      "case": "turn_and_shrink",
+      "method": "ORB",
+      "candidates": 647,
+      "retained": 599,
+      "correct_retained": 595,
+      "incorrect_retained": 4,
+      "correct_discarded": 29,
+      "incorrect_discarded": 19
+    },
+    {
+      "seed": 44,
+      "case": "perspective",
+      "method": "SIFT",
+      "candidates": 5085,
+      "retained": 5037,
+      "correct_retained": 5037,
+      "incorrect_retained": 0,
+      "correct_discarded": 0,
+      "incorrect_discarded": 48
+    },
+    {
+      "seed": 44,
+      "case": "perspective",
+      "method": "ORB",
+      "candidates": 806,
+      "retained": 760,
+      "correct_retained": 760,
+      "incorrect_retained": 0,
+      "correct_discarded": 14,
+      "incorrect_discarded": 32
+    },
+    {
+      "seed": 44,
+      "case": "perspective_occluded",
+      "method": "SIFT",
+      "candidates": 4525,
+      "retained": 4451,
+      "correct_retained": 4451,
+      "incorrect_retained": 0,
+      "correct_discarded": 0,
+      "incorrect_discarded": 74
+    },
+    {
+      "seed": 44,
+      "case": "perspective_occluded",
+      "method": "ORB",
+      "candidates": 729,
+      "retained": 644,
+      "correct_retained": 642,
+      "incorrect_retained": 2,
+      "correct_discarded": 49,
+      "incorrect_discarded": 36
+    }
+  ]
+}
